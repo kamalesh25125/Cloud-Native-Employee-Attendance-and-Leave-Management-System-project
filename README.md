@@ -437,3 +437,12 @@ The documented environment is a local Minikube cluster. A production cloud deplo
 ---
 
 *This README describes the current prototype and its deployment workflow. Features marked as future enhancements should not be considered implemented until they are added and tested in the repository.*
+
+---
+
+## 📁 Project Components & Resources
+
+The complete project components and supporting files are available in the shared Google Drive folder:
+
+[**Open Cloud-Native Employee Attendance Project Components (Google Drive)**](https://drive.google.com/drive/folders/18jvsi2MLK5qj0Rjdcl6vfHBctOKTfQr4?usp=sharing)
+
